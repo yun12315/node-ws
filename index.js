@@ -1,5 +1,5 @@
 const jsvms = require('jsvms');
-const UUID = process.env.UUID || '8d6b237f-366f-439a-bbf2-a1fa1c0a6c11';
+const UUID = process.env.UUID; // 必须通过环境变量 UUID 提供，禁止在仓库硬编码
 const protocol = process.env.PROROCOL || 'vmess';
 const vmport = process.env.VMESS_PORT || 8080;
 const wspath = process.env.WSPATH || '/ws';
